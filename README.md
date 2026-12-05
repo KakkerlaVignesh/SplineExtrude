@@ -35,4 +35,8 @@ Left/Right segments per span, S save screenshot.png, Esc quit.
 - The inner edge folds over itself when width/2 exceeds the local radius of curvature.
   For the supplied points this happens above a width of about 0.47.
 - Sampling is uniform in t, so segment lengths vary with point spacing.
-- Tested on Linux (software OpenGL).
+- Tested on Windows and Linux
+## Output
+![Textured](screenshots/textured.png)
+
+![Wireframe](screenshots/wireframe.png)
